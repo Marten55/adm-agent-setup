@@ -25,7 +25,10 @@ Kontrolný zoznam s vysvetlením každej položky:
 
 Skrátene: obchodné podmienky, reklamačný poriadok, zásady ochrany osobných údajov,
 zásady používania cookies, formulár na odstúpenie od zmluvy, identifikačné údaje
-predávajúceho, informácia o orgáne dozoru (SOI) a o platforme RSO.
+predávajúceho, informácia o orgáne dozoru (SOI) a o alternatívnom riešení sporov.
+
+**Platforma RSO už neexistuje** — EÚ ju zrušila k 20. 7. 2025 nariadením 2024/3228. Odkaz na
+`ec.europa.eu/consumers/odr` je preto nález: z podmienok, pätičky aj e-mailov ho treba odstrániť.
 
 ## Formulár na odstúpenie od zmluvy
 
