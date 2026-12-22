@@ -1,7 +1,7 @@
 # ADM Technics — pravidlá projektu
 
 Setup kódovacieho agenta pre prácu na WooCommerce/WordPress e-shopoch pre slovenských
-klientov. Tento súbor je nadradený default správaniu agenta.
+klientov.
 
 ## Jazyk a výstup
 

@@ -9,7 +9,7 @@
 | 5 | Formulár na odstúpenie od zmluvy | stiahnuteľný súbor + súčasť potvrdenia objednávky | iba spomenutý, neposkytnutý |
 | 6 | Identifikačné údaje predávajúceho | pätička alebo stránka Kontakt | chýba IČO/DIČ alebo adresa sídla |
 | 7 | Informácia o orgáne dozoru (SOI) | obchodné podmienky | chýba úplne |
-| 8 | Odkaz na platformu RSO | obchodné podmienky | chýba úplne |
+| 8 | Alternatívne riešenie sporov (ARS) | obchodné podmienky | stále odkazuje na platformu RSO, zrušenú 20. 7. 2025 |
 | 9 | Cena vrátane DPH | pri každom produkte | cena bez DPH bez upozornenia |
 | 10 | Cena dopravy pred záväznou objednávkou | košík, nie až posledný krok | zobrazí sa až po zadaní adresy |
 | 11 | Zaškrtávacie pole súhlasu | nesmie byť predvyplnené | plugin ho predvolene zaškrtne |
